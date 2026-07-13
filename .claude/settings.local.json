@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/pip install *)",
+      "Bash(npm run *)",
+      "Bash(node -e \"require\\('./frontend/package.json'\\); require\\('./frontend/public/manifest.json'\\); console.log\\('JSON valid'\\)\")",
+      "Bash(.venv/Scripts/python -m pytest tests -q)",
+      "Read(///wsl.localhost/Ubuntu-22.04/home/riyasalavi/career-agent/**)",
+      "Read(//mnt/wsl/Ubuntu-22.04/home/riyasalavi/career-agent/**)",
+      "Bash(wsl *)",
+      "Bash(docker --version)",
+      "Bash(docker build *)",
+      "Bash(docker run *)"
+    ]
+  }
+}

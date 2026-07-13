@@ -1,0 +1,21 @@
+# Personal Data
+spec/profile/profile.riyas.md
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Env
+.env
+
+# Editors/OS
+.DS_Store
+*:Zone.Identifier
